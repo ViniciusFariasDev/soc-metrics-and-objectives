@@ -39,5 +39,3 @@ The main goal of this module is to understand how SOC performance is measured an
 
 ---
 
-## 📂 Repository Structure
-
